@@ -1,0 +1,76 @@
+/* =========================
+   Footer Base
+========================= */
+.footer {
+  background-color: #0B1C2D;
+  color: #B0B8C1;
+  padding: 50px 40px 20px;
+  z-index: 1000;
+}
+
+/* =========================
+   Top Section
+========================= */
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer-title {
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.footer-heading {
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-column li:hover {
+  color: #C9A14A;
+}
+
+/* =========================
+   Middle Trust Section
+========================= */
+.footer-middle {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+  border-top: 1px solid #13293D;
+  border-bottom: 1px solid #13293D;
+  font-size: 14px;
+}
+
+/* =========================
+   Bottom Section
+========================= */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+.footer-links span {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.footer-links span:hover {
+  color: #C9A14A;
+}

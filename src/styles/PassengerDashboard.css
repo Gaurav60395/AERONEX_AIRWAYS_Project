@@ -1,0 +1,496 @@
+/* =========================
+   Dashboard Layout
+========================= */
+.passenger-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background-color: #F5F7FA;
+}
+
+/* =========================
+   Sidebar
+========================= */
+.dashboard-sidebar {
+  width: 240px;
+  background-color: #0B1C2D; /* Deep Navy Blue */
+  color: #FFFFFF;
+  padding: 30px 20px;
+  position: fixed;
+  height: 100vh;
+}
+
+.sidebar-title {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.sidebar-nav a {
+  display: block;
+  color: #FFFFFF;
+  text-decoration: none;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.sidebar-nav a:hover {
+  color: #C9A14A; /* Muted Gold */
+}
+
+/* =========================
+   Main Content
+========================= */
+.dashboard-content {
+  margin-left: 240px;
+  padding: 40px;
+  width: calc(100% - 240px);
+}
+
+/* =========================
+   Sections
+========================= */
+.dashboard-section {
+  background-color: #FFFFFF;
+  padding: 40px;
+  margin-bottom: 40px;
+  border-radius: 6px;
+}
+
+/* =========================
+   Passenger Profile Form
+========================= */
+.profile-form {
+  background-color: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-form h2 {
+  color: #0B1C2D;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Input & Select */
+.profile-form input,
+.profile-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #DADFE6;
+  font-size: 14px;
+}
+
+.profile-form input:focus,
+.profile-form select:focus {
+  outline: none;
+  border-color: #0B1C2D;
+}
+
+/* Save Button */
+.profile-form .primary-btn {
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: block;
+  margin: 25px auto 0 auto;
+
+}
+/* =========================
+   Passenger Profile Form
+========================= */
+.profile-form {
+  background-color: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-form h2 {
+  color: #0B1C2D;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.passenger-toggle-btn {
+  background-color: #0B1C2D;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-top: 35px;
+  margin-left: 0;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+/* Input & Select */
+.profile-form input,
+.profile-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #DADFE6;
+  font-size: 14px;
+}
+
+.profile-form input:focus,
+.profile-form select:focus {
+  outline: none;
+  border-color: #0B1C2D;
+}
+
+/* Save Button */
+.profile-form .primary-btn {
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: block;
+  margin: 25px auto 0 auto;
+ 
+}
+/* =========================
+   Passenger Profile Card
+========================= */
+.passenger-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #C9A14A;
+}
+.profile-card {
+  background-color: #FFFFFF;
+  padding: 35px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 50px auto 40px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.profile-card h2 {
+  color: #0B1C2D;
+  margin-bottom: 20px;
+}
+
+/* Profile text */
+.profile-card p {
+  color: #1C1C1C;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* Edit Button */
+.profile-card .secondary-btn {
+  background-color: transparent;
+  border: 1px solid #C9A14A;
+  color: #C9A14A;
+  padding: 10px 26px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.profile-card .secondary-btn:hover {
+  background-color: #C9A14A;
+  color: #FFFFFF;
+}
+
+/* =========================
+   Wallet Section
+========================= */
+.wallet-input{
+  padding: 10px;
+  border-radius: 9px;
+}
+.wallet-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Wallet text */
+.wallet-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.wallet-label {
+  color: #8A94A6; /* Cool Grey */
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.wallet-amount {
+  color: #0B1C2D; /* Deep Navy Blue */
+  font-size: 34px;
+  font-weight: 600;
+}
+
+/* Button */
+.wallet-btn {
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  margin-left :10px;
+}
+
+/* =========================
+   Tablet
+========================= */
+@media (max-width: 768px) {
+  .wallet-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wallet-amount {
+    font-size: 30px;
+  }
+}
+
+/* =========================
+   Mobile
+========================= */
+@media (max-width: 480px) {
+  .wallet-card {
+    padding: 22px;
+  }
+
+  .wallet-info {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .wallet-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* =========================
+   My Bookings Section
+========================= */
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Booking text */
+.booking-route {
+  color: #0B1C2D;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.booking-info {
+  color: #8A94A6;
+  font-size: 14px;
+}
+
+/* Status badges */
+.booking-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Status colors */
+.booking-status.confirmed {
+  background-color: #2E7D32; /* Success Green */
+  color: #FFFFFF;
+}
+
+.booking-status.waiting {
+  background-color: #F9A825; /* Amber */
+  color: #FFFFFF;
+}
+
+.booking-status.cancelled {
+  background-color: #C62828; /* Red */
+  color: #FFFFFF;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .booking-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-status {
+    margin-top: 10px;
+  }
+}
+/* =========================
+   Quick Actions Section
+========================= */
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.action-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.action-title {
+  color: #0B1C2D;
+  margin-bottom: 8px;
+}
+
+.action-text {
+  color: #8A94A6;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.action-btn {
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  display: inline-block;
+}
+
+/* Disabled button */
+.action-btn.disabled {
+  background-color: #B0B8C1;
+  cursor: not-allowed;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* Table */
+.wallet-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.wallet-table thead {
+  background-color: #0b1c2d;
+  color: #ffffff;
+}
+
+.wallet-table th,
+.wallet-table td {
+  padding: 14px 12px;
+  text-align: left;
+}
+
+.wallet-table tbody tr {
+  border-bottom: 1px solid #e6e9ef;
+}
+
+.wallet-table tbody tr:hover {
+  background-color: #f5f7fa;
+}
+
+/* Credit / Debit styling */
+.wallet-table td:first-child {
+  font-weight: 600;
+}
+
+.wallet-table td:first-child::before {
+  content: "• ";
+  color: #c9a14a;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .wallet-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wallet-amount {
+    font-size: 30px;
+  }
+
+  .wallet-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .wallet-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .wallet-table {
+    font-size: 13px;
+  }
+
+  .wallet-table th,
+  .wallet-table td {
+    padding: 10px 8px;
+  }
+}
+

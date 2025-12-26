@@ -1,0 +1,192 @@
+/* =========================
+   Page Layout
+========================= */
+.search-container {
+  background-color: #F5F7FA; /* Passenger background */
+  min-height: 100vh;
+  padding: 40px 30px;
+}
+
+/* Page Title */
+.search-title {
+  text-align: center;
+  color: #0B1C2D; /* Deep Navy */
+  margin: 40px 0 30px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* =========================
+   Search Form Card
+========================= */
+.search-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Form rows */
+.search-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.search-row label {
+  margin-bottom: 6px;
+  color: #1C1C1C;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.search-row input,
+.search-row select {
+  padding: 12px;
+  border: 1px solid #B0B8C1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Search button */
+.search-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #b7923f;
+}
+
+/* =========================
+   Results Section
+========================= */
+.results-section {
+  margin-top: 60px;
+}
+
+.results-title {
+  text-align: center;
+  color: #0B1C2D;
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   Results Table
+========================= */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  font-size: 14px;
+}
+
+/* Table Head */
+.results-table thead {
+  background-color: #0B1C2D; /* Deep Navy */
+  color: #FFFFFF;
+}
+
+.results-table th,
+.results-table td {
+  padding: 14px 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.results-table th {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Table Body */
+.results-table tbody tr {
+  border-bottom: 1px solid #E4E7EC;
+}
+
+.results-table tbody tr:hover {
+  background-color: #F5F7FA;
+}
+
+/* Seats highlight */
+.results-table td:nth-child(10),
+.results-table td:nth-child(11),
+.results-table td:nth-child(12) {
+  font-weight: 600;
+}
+
+/* Fare highlight */
+.results-table td:nth-child(13),
+.results-table td:nth-child(14),
+.results-table td:nth-child(15) {
+  color: #C9A14A;
+  font-weight: 600;
+}
+
+/* =========================
+   Book Button
+========================= */
+.book-btn {
+  padding: 8px 16px;
+  background-color: #C9A14A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: #b7923f;
+}
+
+/* =========================
+   Responsive Handling
+========================= */
+@media (max-width: 1024px) {
+  .results-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-container {
+    padding: 30px 20px;
+  }
+
+  .search-card {
+    padding: 24px;
+  }
+
+  .search-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-title {
+    font-size: 22px;
+  }
+
+  .search-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+}

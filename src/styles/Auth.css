@@ -1,0 +1,124 @@
+/* =========================
+   Auth Page Base
+========================= */
+.auth-container {
+  min-height: 100vh;
+  background-color: #F5F7FA; /* Passenger background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   Auth Card
+========================= */
+.auth-card {
+  background-color: #FFFFFF;
+  width: 420px;
+  padding: 35px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Title & Subtitle
+========================= */
+.auth-title {
+  text-align: center;
+  color: #0B1C2D; /* Deep Navy Blue */
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: #8A94A6; /* Cool Grey */
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   Toggle Buttons
+========================= */
+.auth-toggle {
+  display: flex;
+  margin-bottom: 25px;
+  border: 1px solid #B0B8C1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.auth-toggle-btn {
+  flex: 1;
+  padding: 10px;
+  background-color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  color: #1C1C1C;
+}
+
+.auth-toggle-btn.active {
+  background-color: #0B1C2D;
+  color: #FFFFFF;
+}
+
+/* =========================
+   Form Fields
+========================= */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-field {
+  margin-bottom: 18px;
+}
+
+.auth-field label {
+  display: block;
+  margin-bottom: 6px;
+  color: #1C1C1C;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #B0B8C1;
+  border-radius: 4px;
+}
+
+/* =========================
+   Submit Button
+========================= */
+.auth-submit-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #C9A14A; /* Muted Gold */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* Forgot Password Link - appears below login button */
+.auth-forgot-link {
+    margin-top: 15px;
+    background: none;
+    border: none;
+    color: #0B1C2D;
+    text-align: center;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: underline;
+    padding: 5px;
+}
+
+/* Back to Login Link - in forgot password card */
+.auth-back-link {
+    margin-top: 15px;
+    background: none;
+    border: none;
+    color: #8A94A6;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 8px;
+}
